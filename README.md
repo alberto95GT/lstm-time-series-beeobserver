@@ -1,4 +1,4 @@
-# LSTM Time Series Forecasting — BeeObserver
+﻿# LSTM Time Series Forecasting — BeeObserver
 
 **[English](#english)** · **[Español](#español)**
 
@@ -17,7 +17,7 @@ To explore the methodology, experiments, figures, and conclusions in detail, ple
 ### Contents
 
 - `lstm_forecasting_beeobserver.pdf` — Technical article (English, 6 pages).
-- `lstm_forecasting_beesobserver.ipynb` — Reproducible PyTorch notebook (English).
+- `lstm_forecasting_beeobserver.ipynb` — Reproducible PyTorch notebook (English).
 - `lstm_prediccion_beeobserver.pdf` — Technical article (Spanish, 6 pages).
 - `lstm_prediccion_beeobserver.ipynb` — Reproducible PyTorch notebook (Spanish).
 
@@ -48,7 +48,7 @@ Para consultar la metodología, los experimentos, las gráficas y las conclusion
 - `lstm_prediccion_beeobserver.pdf` — Artículo técnico (español, 6 páginas).
 - `lstm_prediccion_beeobserver.ipynb` — Cuaderno reproducible en PyTorch (español).
 - `lstm_forecasting_beeobserver.pdf` — Artículo técnico (inglés, 6 páginas).
-- `lstm_forecasting_beesobserver.ipynb` — Cuaderno reproducible en PyTorch (inglés).
+- `lstm_forecasting_beeobserver.ipynb` — Cuaderno reproducible en PyTorch (inglés).
 
 ### Datos y requisitos
 
